@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 16px;
+}
+body {
+  display: grid;
+  min-height: 100vh;
+  font-family: "Montserrat", sans-serif;
+  background-color: hsl(30, 38%, 92%);
+}
+:root {
+  --gaping: 1.2em;
+}
+.attribution {
+  margin: 5em auto;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 1em;
+  -webkit-border-radius: 1em;
+  -moz-border-radius: 1em;
+  -ms-border-radius: 1em;
+  -o-border-radius: 1em;
+  overflow: hidden;
+}
+.mobile-img {
+  width: 100%;
+}
+.desktop-img {
+  display: none;
+}
+.text-container {
+  padding: 1.5em;
+}
+.p1 {
+  font-size: clamp(0.5rem, 3vw, 0.8rem);
+  text-transform: uppercase;
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+  letter-spacing: 0.2rem;
+  margin-bottom: var(--gaping);
+}
+h1 {
+  color: hsl(212, 21%, 14%);
+  font-family: "Fraunces", serif;
+  margin-bottom: var(--gaping);
+}
+.discription {
+  font-size: clamp(0.5rem, 3vw, 0.8rem);
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+  letter-spacing: 0.2rem;
+  margin-bottom: var(--gaping);
+}
+.price {
+  display: flex;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: "Fraunces", serif;
+  gap: 0.8em;
+  color: hsl(158, 36%, 37%);
+}
+.price span {
+  font-size: clamp(0.5rem, 3vw, 0.8rem);
+  place-self: center;
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+.text-container button {
+  margin: var(--gaping) auto 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.5em;
+  font-weight: 700;
+  width: 100%;
+  padding: 1.2em;
+  border: none;
+  background-color: hsl(158, 36%, 37%);
+  color: #fff;
+  border-radius: 0.85em;
+  -webkit-border-radius: 0.85em;
+  -moz-border-radius: 0.85em;
+  -ms-border-radius: 0.85em;
+  -o-border-radius: 0.85em;
+}
+@media (min-width: 48em) {
+  .attribution {
+    place-self: center;
+    width: 38rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .desktop-img {
+    display: inline;
+    max-width: 100%;
+    min-height: 100%;
+  }
+  .text-container {
+    width: 100%;
+    padding: 2em;
+  }
+  .mobile-img {
+    display: none;
+  }
+  .text-container button {
+    cursor: pointer;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+  }
+  .text-container button:hover {
+    background-color: hsl(158, 42%, 18%);
+  }
+}
